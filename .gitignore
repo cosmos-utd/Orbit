@@ -1,0 +1,6 @@
+# Local reverse-engineering captures may contain personal data
+evidence/private/
+*.png
+*.jpg
+!docs/**/*.svg
+.DS_Store
