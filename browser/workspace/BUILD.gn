@@ -1,0 +1,20 @@
+# Copyright 2026 The Orbit Authors
+# SPDX-License-Identifier: BSD-3-Clause
+
+# Chromium-independent model. Keep this target free of //base and //chrome deps
+# so it stays testable without a checkout (tools/test_model.sh).
+source_set("workspace") {
+  sources = [
+    "workspace_model.cc",
+    "workspace_model.h",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [ "workspace_model_unittest.cc" ]
+  deps = [
+    ":workspace",
+    "//testing/gtest",
+  ]
+}

@@ -1,0 +1,25 @@
+name: tools
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python tooling tests
+        run: python3 -m unittest discover -s tools/test -v
+      - name: Patch index is complete
+        run: python3 tools/patches.py verify
+      - name: Patch metrics
+        run: python3 tools/patches.py stats
+      - name: Workspace model tests (ASan + UBSan)
+        env:
+          CXX: clang++
+          SANITIZE: address,undefined
+        run: tools/test_model.sh
