@@ -21,7 +21,7 @@ Orbit is organised around workspaces: a vertical sidebar, Spaces, pinned tabs, F
 
 ## Building
 
-There is nothing to build yet. P-1 will add `tools/sync.py`, which fetches a pinned Chromium with `depot_tools` and builds Orbit as an overlay. Expected requirements (to be confirmed in P-1): macOS on Apple Silicon, Xcode + macOS SDK, `depot_tools`, Python 3, ≥ 32 GB RAM, ≥ 200 GB free disk.
+See [docs/BUILDING.md](docs/BUILDING.md). The tooling and workspace-model tests run without a Chromium checkout. A full Orbit build needs full Xcode and about 150 GiB of free disk, and has not been done yet (P-1).
 
 ## License
 

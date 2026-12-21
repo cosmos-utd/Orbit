@@ -1,0 +1,10 @@
+# Orbit release-like local build. Use: gn gen out/Release --args="import(\"//orbit/build/args/release.gn\")"
+is_debug = false
+is_component_build = false
+symbol_level = 0
+blink_symbol_level = 0
+dcheck_always_on = true          # pre-alpha: keep DCHECKs on
+enable_nacl = false
+proprietary_codecs = false       # revisit with codec licensing review
+ffmpeg_branding = "Chromium"
+target_cpu = "arm64"
