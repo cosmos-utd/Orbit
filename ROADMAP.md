@@ -22,7 +22,11 @@ Reasons:
 
 The GO is limited to P-1. P0 needs the P-1 validation report.
 
-## P-1: Technical proof (next)
+## P-1: Technical proof (in progress)
+
+**Done (2026-12-21):** Chromium pin (159.0.8154.113), `tools/check_env.py`, `tools/sync.py`, `tools/patches.py` (apply / refresh / stats / verify), GN skeleton, CI for tooling, and the Chromium-independent workspace model (Spaces, pinned/Today, folders, splits, Favorites, archive/restore, auto-archive) with 18 tests.
+
+**Blocked:** steps 1–11 below need a machine with full Xcode and ≥ 150 GiB free disk. The maintainer Mac has 30 GiB free and Command Line Tools only (`tools/check_env.py`).
 
 Goal: prove the architecture, not the visuals.
 

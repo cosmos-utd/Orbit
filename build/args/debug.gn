@@ -1,0 +1,6 @@
+# Orbit debug build. Use: gn gen out/Debug --args="import(\"//orbit/build/args/debug.gn\")"
+is_debug = true
+is_component_build = true        # faster incremental links
+symbol_level = 1
+enable_nacl = false
+target_cpu = "arm64"

@@ -4,7 +4,7 @@ Keeping Orbit current with Chromium is a first-class architectural metric. Orbit
 
 ## 1. Version pinning
 
-- `build/CHROMIUM_VERSION` holds the exact upstream tag (for example `NNN.0.XXXX.YY`). It is chosen at P-1 kickoff from the then-current **Stable** release (chromiumdash.appspot.com). For reference, Arc 1.174.3 ships Chromium 158.0.8127.89 (E-02).
+- `build/CHROMIUM_VERSION` holds the exact upstream tag. It is currently **159.0.8154.113**, the Mac Stable release on 2026-12-21 (chromiumdash.appspot.com); Beta was 161.0.8219.4. For reference, Arc 1.174.3 ships Chromium 158.0.8127.89 (E-02).
 - Orbit follows **Stable**, never Dev or Canary, for releases. A canary CI job builds against the next Beta to see conflicts early.
 - Security-only point releases (same major) are taken **within 72 h** of upstream. Major upgrades follow every 4 weeks, within 2 weeks of Stable promotion.
 
